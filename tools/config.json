@@ -1,0 +1,33 @@
+{
+ "n": 3715,
+ "name": "Time Zones & World Clock Cycle Planner",
+ "function": "plans cycles over time-zone days from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#60a5fa",
+ "layout": "grid",
+ "port": 37150,
+ "defaults": [
+  14.0,
+  1.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  14.0,
+  17.0,
+  32.0,
+  2.43
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"44\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"8\"/><path d=\"M16 60 H104 M60 16 #60a5fa40 38 40 82 60 104 M60 16 #60a5fa80 38 80 82 60 104\" fill=\"none\" stroke=\"#60a5fa\" stroke-width=\"5\"/></svg>"
+}
